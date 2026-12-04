@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connectify - Profile</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav>
+        <h2>Connectify</h2>
+        <a href="index.html">Home</a>
+        <button id="logoutBtn">Logout</button>
+    </nav>
+
+    <div class="profile-container">
+        <h2 id="profileUsername">Loading...</h2>
+        <p id="profileBio">No bio added yet.</p>
+
+        <div class="bio-edit">
+            <input type="text" id="bioInput" placeholder="Write your bio">
+            <button id="saveBioBtn">Save Bio</button>
+            <p id="bioMessage"></p>
+        </div>
+
+        <div class="profile-stats">
+            <p>Posts: <span id="totalPosts">0</span></p>
+            <p>Followers: <span id="totalFollowers">0</span></p>
+            <p>Following: <span id="totalFollowing">0</span></p>
+        </div>
+
+        <h3>My Posts</h3>
+        <div id="myPosts"></div>
+    </div>
+
+    <script src="js/profile.js"></script>
+</body>
+</html>

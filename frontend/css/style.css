@@ -1,0 +1,263 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f2f4f8;
+    color: #222;
+}
+
+.auth-container {
+    width: 380px;
+    margin: 70px auto;
+    text-align: center;
+}
+
+.auth-container h1 {
+    color: #4267e8;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.auth-container > p {
+    margin-bottom: 25px;
+    color: #666;
+}
+
+.auth-box {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    margin-bottom: 20px;
+}
+
+.auth-box h2 {
+    margin-bottom: 20px;
+}
+
+.auth-box input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    outline: none;
+}
+
+.auth-box button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background: #4267e8;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.auth-box button:hover {
+    background: #3152c7;
+}
+
+.auth-box p {
+    margin-top: 15px;
+}
+
+a {
+    color: #4267e8;
+    text-decoration: none;
+}
+
+.hidden {
+    display: none;
+}
+
+#message {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+
+
+/* Home Page */
+
+.navbar {
+    background: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.navbar h2 {
+    color: #4267e8;
+}
+
+.navbar a {
+    margin: 0 15px;
+}
+
+.navbar button {
+    padding: 9px 16px;
+    background: #4267e8;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.feed-container {
+    max-width: 650px;
+    margin: 35px auto;
+    padding: 0 15px;
+}
+
+.create-post, .post-card {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.create-post h2, .feed h2 {
+    margin-bottom: 15px;
+}
+
+.create-post textarea {
+    width: 100%;
+    height: 100px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    resize: vertical;
+}
+
+.create-post button, .post-card button {
+    background: #4267e8;
+    color: white;
+    border: none;
+    padding: 9px 16px;
+    margin-top: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.post-card h3 {
+    margin-bottom: 10px;
+}
+
+.post-card p {
+    margin: 12px 0;
+    line-height: 1.5;
+}
+
+.post-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.post-actions button {
+    margin-top: 5px;
+}
+
+#postMessage {
+    margin-top: 10px;
+}
+
+
+.post-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.post-card small {
+    color: #888;
+}
+
+.post-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border-top: 1px solid #eee;
+    padding-top: 12px;
+}
+
+.post-actions button {
+    margin-top: 0;
+}
+
+.post-actions span {
+    font-size: 14px;
+    color: #666;
+}
+
+.comment-section {
+    margin-top: 10px;
+}
+
+
+
+.comment-section {
+    margin-top: 12px;
+    padding: 10px;
+    border-top: 1px solid #eee;
+}
+
+.comment-section p {
+    padding: 7px;
+    background: #f2f4f8;
+    border-radius: 5px;
+}
+
+.comment-section input {
+    padding: 10px;
+    width: 70%;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.comment-section button {
+    margin-left: 8px;
+}
+
+
+
+.profile-container {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+}
+
+.profile-stats {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 0;
+    padding: 15px;
+    background: #f2f4f8;
+    border-radius: 8px;
+}
+
+.bio-edit {
+    margin-top: 15px;
+}
+
+.bio-edit input {
+    padding: 10px;
+    width: 65%;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.profile-container h3 {
+    margin-top: 25px;
+}

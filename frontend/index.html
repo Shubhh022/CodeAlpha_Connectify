@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connectify - Home</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>Connectify</h2>
+
+        <div>
+            <span id="welcomeUser"></span>
+            <a href="profile.html">My Profile</a>
+            <button id="logoutBtn">Logout</button>
+        </div>
+    </nav>
+
+    <main class="feed-container">
+
+        <section class="create-post">
+            <h2>Create a Post</h2>
+
+            <textarea id="postContent" placeholder="What's on your mind?"></textarea>
+
+            <button id="createPostBtn">Share Post</button>
+            <p id="postMessage"></p>
+        </section>
+
+        <section class="feed">
+            <h2>Recent Posts</h2>
+            <div id="postsContainer"></div>
+        </section>
+
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
